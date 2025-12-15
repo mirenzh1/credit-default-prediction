@@ -6,3 +6,4 @@ __pycache__/
 # ignore raw csv, keep zipped
 LendingClub_ds/*.csv
 LendingClub_ds/lc_train_processed.csv.zip
+LendingClub_ds/lc_train_processed.csv.zip
