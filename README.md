@@ -11,9 +11,9 @@ Many credit risk models rely on post approval information or random data splits,
 The dataset consists of accepted LendingClub loans from 2015 to 2019. The prediction target is binary, distinguishing default like outcomes from fully paid loans.
 
 Data is split chronologically:
-Training: 2015 to 2017  
-Validation: 2018  
-Test: 2019  
+Training: 2015 to 2016
+Validation: 2017
+Test: 2018
 
 No shuffling is used.
 
