@@ -1,0 +1,53 @@
+(.venv) sammimi@Sammis-MacBook-Pro ds % python3 train_logistic.py                                                                    
+Shapes:
+  Train: (674556, 152)
+  Validation: (177325, 152)
+  Test: (63539, 152)
+Tuning Logistic Regression hyperparameters:
+  params = {'C': 0.01, 'class_weight': None}, Validation AUC = 0.7022
+  params = {'C': 0.01, 'class_weight': 'balanced'}, Validation AUC = 0.7016
+  params = {'C': 0.1, 'class_weight': None}, Validation AUC = 0.7023
+  params = {'C': 0.1, 'class_weight': 'balanced'}, Validation AUC = 0.7016
+  params = {'C': 1.0, 'class_weight': None}, Validation AUC = 0.7023
+  params = {'C': 1.0, 'class_weight': 'balanced'}, Validation AUC = 0.7016
+  params = {'C': 10.0, 'class_weight': None}, Validation AUC = 0.7023
+  params = {'C': 10.0, 'class_weight': 'balanced'}, Validation AUC = 0.7015
+  params = {'C': 100.0, 'class_weight': None}, Validation AUC = 0.7023
+  params = {'C': 100.0, 'class_weight': 'balanced'}, Validation AUC = 0.7016
+
+Summary of Logistic Regression hyperparameter search:
+  {'C': 0.01, 'class_weight': None} -> AUC = 0.7022
+  {'C': 0.01, 'class_weight': 'balanced'} -> AUC = 0.7016
+  {'C': 0.1, 'class_weight': None} -> AUC = 0.7023
+  {'C': 0.1, 'class_weight': 'balanced'} -> AUC = 0.7016
+  {'C': 1.0, 'class_weight': None} -> AUC = 0.7023
+  {'C': 1.0, 'class_weight': 'balanced'} -> AUC = 0.7016
+  {'C': 10.0, 'class_weight': None} -> AUC = 0.7023
+  {'C': 10.0, 'class_weight': 'balanced'} -> AUC = 0.7015
+  {'C': 100.0, 'class_weight': None} -> AUC = 0.7023
+  {'C': 100.0, 'class_weight': 'balanced'} -> AUC = 0.7016
+
+Best Logistic Regression params: {'C': 0.1, 'class_weight': None}, best AUC = 0.7023
+Logistic Regression tuning finished.
+Validation (best LR) AUC: 0.7023
+Test (best LR) AUC: 0.6969
+
+Metrics for Validation:
+  Accuracy : 0.741
+  F1-score: 0.2486
+  Precision: 0.5448
+  Recall   : 0.1611
+  Confusion matrix:
+[[123803   6349]
+ [ 39575   7598]]
+
+Metrics for Test:
+  Accuracy : 0.7463
+  F1-score: 0.2227
+  Precision: 0.4972
+  Recall   : 0.1435
+  Confusion matrix:
+[[45108  2336]
+ [13785  2310]]
+Saved predictions to logistic_val_pred.csv
+Saved predictions to logistic_test_pred.csv

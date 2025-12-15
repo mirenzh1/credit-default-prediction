@@ -1,0 +1,129 @@
+(.venv) sammimi@Sammis-MacBook-Pro ds % python3 train_tree.py                                                                        
+Shapes:
+  Train: (674556, 152)
+  Validation: (177325, 152)
+  Test: (63539, 152)
+Tuning Decision Tree hyperparameters:
+  params = {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 10, 'class_weight': None}, -> Val AUC = 0.6755
+  params = {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 10, 'class_weight': 'balanced'}, -> Val AUC = 0.6739
+  params = {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 50, 'class_weight': None}, -> Val AUC = 0.6755
+  params = {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 50, 'class_weight': 'balanced'}, -> Val AUC = 0.6739
+  params = {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 200, 'class_weight': None}, -> Val AUC = 0.6755
+  params = {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 200, 'class_weight': 'balanced'}, -> Val AUC = 0.6739
+  params = {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 10, 'class_weight': None}, -> Val AUC = 0.6830
+  params = {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 10, 'class_weight': 'balanced'}, -> Val AUC = 0.6824
+  params = {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 50, 'class_weight': None}, -> Val AUC = 0.6830
+  params = {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 50, 'class_weight': 'balanced'}, -> Val AUC = 0.6824
+  params = {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 200, 'class_weight': None}, -> Val AUC = 0.6830
+  params = {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 200, 'class_weight': 'balanced'}, -> Val AUC = 0.6824
+  params = {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 10, 'class_weight': None}, -> Val AUC = 0.6866
+  params = {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 10, 'class_weight': 'balanced'}, -> Val AUC = 0.6857
+  params = {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 50, 'class_weight': None}, -> Val AUC = 0.6865
+  params = {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 50, 'class_weight': 'balanced'}, -> Val AUC = 0.6859
+  params = {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 200, 'class_weight': None}, -> Val AUC = 0.6870
+  params = {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 200, 'class_weight': 'balanced'}, -> Val AUC = 0.6860
+  params = {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10, 'class_weight': None}, -> Val AUC = 0.6835
+  params = {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10, 'class_weight': 'balanced'}, -> Val AUC = 0.6802
+  params = {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 50, 'class_weight': None}, -> Val AUC = 0.6843
+  params = {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 50, 'class_weight': 'balanced'}, -> Val AUC = 0.6819
+  params = {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 200, 'class_weight': None}, -> Val AUC = 0.6866
+  params = {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 200, 'class_weight': 'balanced'}, -> Val AUC = 0.6852
+  params = {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 10, 'class_weight': None}, -> Val AUC = 0.6742
+  params = {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 10, 'class_weight': 'balanced'}, -> Val AUC = 0.6739
+  params = {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 50, 'class_weight': None}, -> Val AUC = 0.6742
+  params = {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 50, 'class_weight': 'balanced'}, -> Val AUC = 0.6739
+  params = {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 200, 'class_weight': None}, -> Val AUC = 0.6742
+  params = {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 200, 'class_weight': 'balanced'}, -> Val AUC = 0.6739
+  params = {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 10, 'class_weight': None}, -> Val AUC = 0.6833
+  params = {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 10, 'class_weight': 'balanced'}, -> Val AUC = 0.6822
+  params = {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 50, 'class_weight': None}, -> Val AUC = 0.6833
+  params = {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 50, 'class_weight': 'balanced'}, -> Val AUC = 0.6822
+  params = {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 200, 'class_weight': None}, -> Val AUC = 0.6833
+  params = {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 200, 'class_weight': 'balanced'}, -> Val AUC = 0.6822
+  params = {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 10, 'class_weight': None}, -> Val AUC = 0.6864
+  params = {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 10, 'class_weight': 'balanced'}, -> Val AUC = 0.6861
+  params = {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 50, 'class_weight': None}, -> Val AUC = 0.6862
+  params = {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 50, 'class_weight': 'balanced'}, -> Val AUC = 0.6860
+  params = {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 200, 'class_weight': None}, -> Val AUC = 0.6866
+  params = {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 200, 'class_weight': 'balanced'}, -> Val AUC = 0.6863
+  params = {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10, 'class_weight': None}, -> Val AUC = 0.6825
+  params = {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10, 'class_weight': 'balanced'}, -> Val AUC = 0.6816
+  params = {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 50, 'class_weight': None}, -> Val AUC = 0.6836
+  params = {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 50, 'class_weight': 'balanced'}, -> Val AUC = 0.6823
+  params = {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 200, 'class_weight': None}, -> Val AUC = 0.6849
+  params = {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 200, 'class_weight': 'balanced'}, -> Val AUC = 0.6849
+
+Summary of Decision Tree hyperparameter search:
+  {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 10, 'class_weight': None} -> AUC = 0.6755
+  {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 10, 'class_weight': 'balanced'} -> AUC = 0.6739
+  {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 50, 'class_weight': None} -> AUC = 0.6755
+  {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 50, 'class_weight': 'balanced'} -> AUC = 0.6739
+  {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 200, 'class_weight': None} -> AUC = 0.6755
+  {'criterion': 'gini', 'max_depth': 4, 'min_samples_leaf': 200, 'class_weight': 'balanced'} -> AUC = 0.6739
+  {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 10, 'class_weight': None} -> AUC = 0.6830
+  {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 10, 'class_weight': 'balanced'} -> AUC = 0.6824
+  {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 50, 'class_weight': None} -> AUC = 0.6830
+  {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 50, 'class_weight': 'balanced'} -> AUC = 0.6824
+  {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 200, 'class_weight': None} -> AUC = 0.6830
+  {'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 200, 'class_weight': 'balanced'} -> AUC = 0.6824
+  {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 10, 'class_weight': None} -> AUC = 0.6866
+  {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 10, 'class_weight': 'balanced'} -> AUC = 0.6857
+  {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 50, 'class_weight': None} -> AUC = 0.6865
+  {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 50, 'class_weight': 'balanced'} -> AUC = 0.6859
+  {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 200, 'class_weight': None} -> AUC = 0.6870
+  {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 200, 'class_weight': 'balanced'} -> AUC = 0.6860
+  {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10, 'class_weight': None} -> AUC = 0.6835
+  {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10, 'class_weight': 'balanced'} -> AUC = 0.6802
+  {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 50, 'class_weight': None} -> AUC = 0.6843
+  {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 50, 'class_weight': 'balanced'} -> AUC = 0.6819
+  {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 200, 'class_weight': None} -> AUC = 0.6866
+  {'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 200, 'class_weight': 'balanced'} -> AUC = 0.6852
+  {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 10, 'class_weight': None} -> AUC = 0.6742
+  {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 10, 'class_weight': 'balanced'} -> AUC = 0.6739
+  {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 50, 'class_weight': None} -> AUC = 0.6742
+  {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 50, 'class_weight': 'balanced'} -> AUC = 0.6739
+  {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 200, 'class_weight': None} -> AUC = 0.6742
+  {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 200, 'class_weight': 'balanced'} -> AUC = 0.6739
+  {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 10, 'class_weight': None} -> AUC = 0.6833
+  {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 10, 'class_weight': 'balanced'} -> AUC = 0.6822
+  {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 50, 'class_weight': None} -> AUC = 0.6833
+  {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 50, 'class_weight': 'balanced'} -> AUC = 0.6822
+  {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 200, 'class_weight': None} -> AUC = 0.6833
+  {'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 200, 'class_weight': 'balanced'} -> AUC = 0.6822
+  {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 10, 'class_weight': None} -> AUC = 0.6864
+  {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 10, 'class_weight': 'balanced'} -> AUC = 0.6861
+  {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 50, 'class_weight': None} -> AUC = 0.6862
+  {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 50, 'class_weight': 'balanced'} -> AUC = 0.6860
+  {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 200, 'class_weight': None} -> AUC = 0.6866
+  {'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 200, 'class_weight': 'balanced'} -> AUC = 0.6863
+  {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10, 'class_weight': None} -> AUC = 0.6825
+  {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10, 'class_weight': 'balanced'} -> AUC = 0.6816
+  {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 50, 'class_weight': None} -> AUC = 0.6836
+  {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 50, 'class_weight': 'balanced'} -> AUC = 0.6823
+  {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 200, 'class_weight': None} -> AUC = 0.6849
+  {'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 200, 'class_weight': 'balanced'} -> AUC = 0.6849
+
+Best Decision Tree params: {'criterion': 'gini', 'max_depth': 8, 'min_samples_leaf': 200, 'class_weight': None}, best AUC = 0.6870
+Decision Tree tuning finished.
+Validation (best Tree) AUC: 0.6870
+Test (best Tree) AUC: 0.6877
+
+Metrics for Validation:
+  Accuracy : 0.7383
+  F1-score: 0.2166
+  Precision: 0.5315
+  Recall   : 0.136
+  Confusion matrix:
+[[124496   5656]
+ [ 40757   6416]]
+
+Metrics for Test:
+  Accuracy : 0.7475
+  F1-score: 0.1899
+  Precision: 0.507
+  Recall   : 0.1168
+  Confusion matrix:
+[[45616  1828]
+ [14215  1880]]
+Saved predictions to tree_val_pred.csv
+Saved predictions to tree_test_pred.csv

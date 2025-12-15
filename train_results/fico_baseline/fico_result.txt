@@ -1,0 +1,67 @@
+(.venv) sammimi@Sammis-MacBook-Pro ds % python3 fico/train_fico.py                                                                   
+Shapes:
+  Train: (674556, 152)
+  Validation: (177325, 152)
+  Test: (63539, 152)
+FICO bin baseline training:
+  Number of bins used: 15
+  Global default rate: 0.2223
+Validation ROC AUC (FICO bin baseline): 0.5956
+Test ROC AUC (FICO bin baseline): 0.5878
+/Users/sammimi/Documents/ori/Emory/Atlanta/25_Fall/CS334/Project/ds/.venv/lib/python3.14/site-packages/sklearn/metrics/_classification.py:1731: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+Metrics for FICO bin baseline - Validation:
+  Accuracy : 0.734
+  F1-score: 0.0
+  Precision: 0.0
+  Recall   : 0.0
+  Confusion matrix:
+[[130152      0]
+ [ 47173      0]]
+/Users/sammimi/Documents/ori/Emory/Atlanta/25_Fall/CS334/Project/ds/.venv/lib/python3.14/site-packages/sklearn/metrics/_classification.py:1731: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+Metrics for FICO bin baseline - Test:
+  Accuracy : 0.7467
+  F1-score: 0.0
+  Precision: 0.0
+  Recall   : 0.0
+  Confusion matrix:
+[[47444     0]
+ [16095     0]]
+
+PR-AUC (Average Precision) for FICO bin baseline: 0.3190
+Logistic(FICO) baseline fitted:
+  Coefficient: -0.39147161329608454
+  Intercept: -1.293729793977454
+Validation ROC AUC (Logistic(FICO)): 0.5964
+Test ROC AUC (Logistic(FICO)): 0.5890
+/Users/sammimi/Documents/ori/Emory/Atlanta/25_Fall/CS334/Project/ds/.venv/lib/python3.14/site-packages/sklearn/metrics/_classification.py:1731: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+Metrics for Logistic(FICO) - Validation:
+  Accuracy : 0.734
+  F1-score: 0.0
+  Precision: 0.0
+  Recall   : 0.0
+  Confusion matrix:
+[[130152      0]
+ [ 47173      0]]
+/Users/sammimi/Documents/ori/Emory/Atlanta/25_Fall/CS334/Project/ds/.venv/lib/python3.14/site-packages/sklearn/metrics/_classification.py:1731: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+Metrics for Logistic(FICO) - Test:
+  Accuracy : 0.7467
+  F1-score: 0.0
+  Precision: 0.0
+  Recall   : 0.0
+  Confusion matrix:
+[[47444     0]
+ [16095     0]]
+
+PR-AUC (Average Precision) for Logistic(FICO): 0.3210
+Saved predictions to fico_bin_val_pred.csv
+Saved predictions to fico_bin_test_pred.csv
+Saved predictions to fico_logit_val_pred.csv
+Saved predictions to fico_logit_test_pred.csv

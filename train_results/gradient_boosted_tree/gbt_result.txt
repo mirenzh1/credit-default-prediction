@@ -1,0 +1,141 @@
+(.venv) sammimi@Sammis-MacBook-Pro ds % python3 train_gbt.py                                                                         
+Shapes:
+  Train: (674556, 152)
+  Validation: (177325, 152)
+  Test: (63539, 152)
+Tuning GBT hyperparameters:
+  max_depth = 2, lr = 0.05, max_iter = 200, min_leaf = 20 -> Val AUC = 0.6984
+  max_depth = 2, lr = 0.05, max_iter = 200, min_leaf = 50 -> Val AUC = 0.6984
+  max_depth = 2, lr = 0.05, max_iter = 200, min_leaf = 200 -> Val AUC = 0.6984
+  max_depth = 2, lr = 0.05, max_iter = 300, min_leaf = 20 -> Val AUC = 0.7020
+  max_depth = 2, lr = 0.05, max_iter = 300, min_leaf = 50 -> Val AUC = 0.7021
+  max_depth = 2, lr = 0.05, max_iter = 300, min_leaf = 200 -> Val AUC = 0.7020
+  max_depth = 2, lr = 0.05, max_iter = 400, min_leaf = 20 -> Val AUC = 0.7043
+  max_depth = 2, lr = 0.05, max_iter = 400, min_leaf = 50 -> Val AUC = 0.7042
+  max_depth = 2, lr = 0.05, max_iter = 400, min_leaf = 200 -> Val AUC = 0.7041
+  max_depth = 2, lr = 0.1, max_iter = 200, min_leaf = 20 -> Val AUC = 0.7040
+  max_depth = 2, lr = 0.1, max_iter = 200, min_leaf = 50 -> Val AUC = 0.7041
+  max_depth = 2, lr = 0.1, max_iter = 200, min_leaf = 200 -> Val AUC = 0.7040
+  max_depth = 2, lr = 0.1, max_iter = 300, min_leaf = 20 -> Val AUC = 0.7072
+  max_depth = 2, lr = 0.1, max_iter = 300, min_leaf = 50 -> Val AUC = 0.7072
+  max_depth = 2, lr = 0.1, max_iter = 300, min_leaf = 200 -> Val AUC = 0.7072
+  max_depth = 2, lr = 0.1, max_iter = 400, min_leaf = 20 -> Val AUC = 0.7094
+  max_depth = 2, lr = 0.1, max_iter = 400, min_leaf = 50 -> Val AUC = 0.7093
+  max_depth = 2, lr = 0.1, max_iter = 400, min_leaf = 200 -> Val AUC = 0.7093
+  max_depth = 3, lr = 0.05, max_iter = 200, min_leaf = 20 -> Val AUC = 0.7036
+  max_depth = 3, lr = 0.05, max_iter = 200, min_leaf = 50 -> Val AUC = 0.7036
+  max_depth = 3, lr = 0.05, max_iter = 200, min_leaf = 200 -> Val AUC = 0.7037
+  max_depth = 3, lr = 0.05, max_iter = 300, min_leaf = 20 -> Val AUC = 0.7069
+  max_depth = 3, lr = 0.05, max_iter = 300, min_leaf = 50 -> Val AUC = 0.7069
+  max_depth = 3, lr = 0.05, max_iter = 300, min_leaf = 200 -> Val AUC = 0.7070
+  max_depth = 3, lr = 0.05, max_iter = 400, min_leaf = 20 -> Val AUC = 0.7093
+  max_depth = 3, lr = 0.05, max_iter = 400, min_leaf = 50 -> Val AUC = 0.7093
+  max_depth = 3, lr = 0.05, max_iter = 400, min_leaf = 200 -> Val AUC = 0.7092
+  max_depth = 3, lr = 0.1, max_iter = 200, min_leaf = 20 -> Val AUC = 0.7096
+  max_depth = 3, lr = 0.1, max_iter = 200, min_leaf = 50 -> Val AUC = 0.7094
+  max_depth = 3, lr = 0.1, max_iter = 200, min_leaf = 200 -> Val AUC = 0.7093
+  max_depth = 3, lr = 0.1, max_iter = 300, min_leaf = 20 -> Val AUC = 0.7129
+  max_depth = 3, lr = 0.1, max_iter = 300, min_leaf = 50 -> Val AUC = 0.7128
+  max_depth = 3, lr = 0.1, max_iter = 300, min_leaf = 200 -> Val AUC = 0.7126
+  max_depth = 3, lr = 0.1, max_iter = 400, min_leaf = 20 -> Val AUC = 0.7147
+  max_depth = 3, lr = 0.1, max_iter = 400, min_leaf = 50 -> Val AUC = 0.7146
+  max_depth = 3, lr = 0.1, max_iter = 400, min_leaf = 200 -> Val AUC = 0.7146
+  max_depth = 4, lr = 0.05, max_iter = 200, min_leaf = 20 -> Val AUC = 0.7075
+  max_depth = 4, lr = 0.05, max_iter = 200, min_leaf = 50 -> Val AUC = 0.7076
+  max_depth = 4, lr = 0.05, max_iter = 200, min_leaf = 200 -> Val AUC = 0.7074
+  max_depth = 4, lr = 0.05, max_iter = 300, min_leaf = 20 -> Val AUC = 0.7108
+  max_depth = 4, lr = 0.05, max_iter = 300, min_leaf = 50 -> Val AUC = 0.7109
+  max_depth = 4, lr = 0.05, max_iter = 300, min_leaf = 200 -> Val AUC = 0.7106
+  max_depth = 4, lr = 0.05, max_iter = 400, min_leaf = 20 -> Val AUC = 0.7132
+  max_depth = 4, lr = 0.05, max_iter = 400, min_leaf = 50 -> Val AUC = 0.7132
+  max_depth = 4, lr = 0.05, max_iter = 400, min_leaf = 200 -> Val AUC = 0.7131
+  max_depth = 4, lr = 0.1, max_iter = 200, min_leaf = 20 -> Val AUC = 0.7130
+  max_depth = 4, lr = 0.1, max_iter = 200, min_leaf = 50 -> Val AUC = 0.7129
+  max_depth = 4, lr = 0.1, max_iter = 200, min_leaf = 200 -> Val AUC = 0.7130
+  max_depth = 4, lr = 0.1, max_iter = 300, min_leaf = 20 -> Val AUC = 0.7159
+  max_depth = 4, lr = 0.1, max_iter = 300, min_leaf = 50 -> Val AUC = 0.7157
+  max_depth = 4, lr = 0.1, max_iter = 300, min_leaf = 200 -> Val AUC = 0.7161
+  max_depth = 4, lr = 0.1, max_iter = 400, min_leaf = 20 -> Val AUC = 0.7175
+  max_depth = 4, lr = 0.1, max_iter = 400, min_leaf = 50 -> Val AUC = 0.7174
+  max_depth = 4, lr = 0.1, max_iter = 400, min_leaf = 200 -> Val AUC = 0.7178
+
+Summary of GBT hyperparameter search:
+  {'max_depth': 2, 'learning_rate': 0.05, 'max_iter': 200, 'min_samples_leaf': 20} -> AUC = 0.6984
+  {'max_depth': 2, 'learning_rate': 0.05, 'max_iter': 200, 'min_samples_leaf': 50} -> AUC = 0.6984
+  {'max_depth': 2, 'learning_rate': 0.05, 'max_iter': 200, 'min_samples_leaf': 200} -> AUC = 0.6984
+  {'max_depth': 2, 'learning_rate': 0.05, 'max_iter': 300, 'min_samples_leaf': 20} -> AUC = 0.7020
+  {'max_depth': 2, 'learning_rate': 0.05, 'max_iter': 300, 'min_samples_leaf': 50} -> AUC = 0.7021
+  {'max_depth': 2, 'learning_rate': 0.05, 'max_iter': 300, 'min_samples_leaf': 200} -> AUC = 0.7020
+  {'max_depth': 2, 'learning_rate': 0.05, 'max_iter': 400, 'min_samples_leaf': 20} -> AUC = 0.7043
+  {'max_depth': 2, 'learning_rate': 0.05, 'max_iter': 400, 'min_samples_leaf': 50} -> AUC = 0.7042
+  {'max_depth': 2, 'learning_rate': 0.05, 'max_iter': 400, 'min_samples_leaf': 200} -> AUC = 0.7041
+  {'max_depth': 2, 'learning_rate': 0.1, 'max_iter': 200, 'min_samples_leaf': 20} -> AUC = 0.7040
+  {'max_depth': 2, 'learning_rate': 0.1, 'max_iter': 200, 'min_samples_leaf': 50} -> AUC = 0.7041
+  {'max_depth': 2, 'learning_rate': 0.1, 'max_iter': 200, 'min_samples_leaf': 200} -> AUC = 0.7040
+  {'max_depth': 2, 'learning_rate': 0.1, 'max_iter': 300, 'min_samples_leaf': 20} -> AUC = 0.7072
+  {'max_depth': 2, 'learning_rate': 0.1, 'max_iter': 300, 'min_samples_leaf': 50} -> AUC = 0.7072
+  {'max_depth': 2, 'learning_rate': 0.1, 'max_iter': 300, 'min_samples_leaf': 200} -> AUC = 0.7072
+  {'max_depth': 2, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 20} -> AUC = 0.7094
+  {'max_depth': 2, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 50} -> AUC = 0.7093
+  {'max_depth': 2, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 200} -> AUC = 0.7093
+  {'max_depth': 3, 'learning_rate': 0.05, 'max_iter': 200, 'min_samples_leaf': 20} -> AUC = 0.7036
+  {'max_depth': 3, 'learning_rate': 0.05, 'max_iter': 200, 'min_samples_leaf': 50} -> AUC = 0.7036
+  {'max_depth': 3, 'learning_rate': 0.05, 'max_iter': 200, 'min_samples_leaf': 200} -> AUC = 0.7037
+  {'max_depth': 3, 'learning_rate': 0.05, 'max_iter': 300, 'min_samples_leaf': 20} -> AUC = 0.7069
+  {'max_depth': 3, 'learning_rate': 0.05, 'max_iter': 300, 'min_samples_leaf': 50} -> AUC = 0.7069
+  {'max_depth': 3, 'learning_rate': 0.05, 'max_iter': 300, 'min_samples_leaf': 200} -> AUC = 0.7070
+  {'max_depth': 3, 'learning_rate': 0.05, 'max_iter': 400, 'min_samples_leaf': 20} -> AUC = 0.7093
+  {'max_depth': 3, 'learning_rate': 0.05, 'max_iter': 400, 'min_samples_leaf': 50} -> AUC = 0.7093
+  {'max_depth': 3, 'learning_rate': 0.05, 'max_iter': 400, 'min_samples_leaf': 200} -> AUC = 0.7092
+  {'max_depth': 3, 'learning_rate': 0.1, 'max_iter': 200, 'min_samples_leaf': 20} -> AUC = 0.7096
+  {'max_depth': 3, 'learning_rate': 0.1, 'max_iter': 200, 'min_samples_leaf': 50} -> AUC = 0.7094
+  {'max_depth': 3, 'learning_rate': 0.1, 'max_iter': 200, 'min_samples_leaf': 200} -> AUC = 0.7093
+  {'max_depth': 3, 'learning_rate': 0.1, 'max_iter': 300, 'min_samples_leaf': 20} -> AUC = 0.7129
+  {'max_depth': 3, 'learning_rate': 0.1, 'max_iter': 300, 'min_samples_leaf': 50} -> AUC = 0.7128
+  {'max_depth': 3, 'learning_rate': 0.1, 'max_iter': 300, 'min_samples_leaf': 200} -> AUC = 0.7126
+  {'max_depth': 3, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 20} -> AUC = 0.7147
+  {'max_depth': 3, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 50} -> AUC = 0.7146
+  {'max_depth': 3, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 200} -> AUC = 0.7146
+  {'max_depth': 4, 'learning_rate': 0.05, 'max_iter': 200, 'min_samples_leaf': 20} -> AUC = 0.7075
+  {'max_depth': 4, 'learning_rate': 0.05, 'max_iter': 200, 'min_samples_leaf': 50} -> AUC = 0.7076
+  {'max_depth': 4, 'learning_rate': 0.05, 'max_iter': 200, 'min_samples_leaf': 200} -> AUC = 0.7074
+  {'max_depth': 4, 'learning_rate': 0.05, 'max_iter': 300, 'min_samples_leaf': 20} -> AUC = 0.7108
+  {'max_depth': 4, 'learning_rate': 0.05, 'max_iter': 300, 'min_samples_leaf': 50} -> AUC = 0.7109
+  {'max_depth': 4, 'learning_rate': 0.05, 'max_iter': 300, 'min_samples_leaf': 200} -> AUC = 0.7106
+  {'max_depth': 4, 'learning_rate': 0.05, 'max_iter': 400, 'min_samples_leaf': 20} -> AUC = 0.7132
+  {'max_depth': 4, 'learning_rate': 0.05, 'max_iter': 400, 'min_samples_leaf': 50} -> AUC = 0.7132
+  {'max_depth': 4, 'learning_rate': 0.05, 'max_iter': 400, 'min_samples_leaf': 200} -> AUC = 0.7131
+  {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 200, 'min_samples_leaf': 20} -> AUC = 0.7130
+  {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 200, 'min_samples_leaf': 50} -> AUC = 0.7129
+  {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 200, 'min_samples_leaf': 200} -> AUC = 0.7130
+  {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 300, 'min_samples_leaf': 20} -> AUC = 0.7159
+  {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 300, 'min_samples_leaf': 50} -> AUC = 0.7157
+  {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 300, 'min_samples_leaf': 200} -> AUC = 0.7161
+  {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 20} -> AUC = 0.7175
+  {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 50} -> AUC = 0.7174
+  {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 200} -> AUC = 0.7178
+
+Best GBT params: {'max_depth': 4, 'learning_rate': 0.1, 'max_iter': 400, 'min_samples_leaf': 200}, best AUC = 0.7178
+GBT tuning finished.
+Validation (best GBT) AUC: 0.7178
+Test (best GBT) AUC: 0.7188
+
+Metrics for Validation:
+  Accuracy : 0.746
+  F1-score: 0.2413
+  Precision: 0.5876
+  Recall   : 0.1518
+  Confusion matrix:
+[[125125   5027]
+ [ 40011   7162]]
+
+Metrics for Test:
+  Accuracy : 0.7548
+  F1-score: 0.2246
+  Precision: 0.5646
+  Recall   : 0.1402
+  Confusion matrix:
+[[45704  1740]
+ [13839  2256]]
+Saved predictions to gbt_val_pred.csv
+Saved predictions to gbt_test_pred.csv

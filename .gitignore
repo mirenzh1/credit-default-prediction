@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# ignore raw csv, keep zipped
+LendingClub_ds/*.csv
