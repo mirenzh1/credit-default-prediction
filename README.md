@@ -8,7 +8,7 @@ This project builds a leakage free, time aware credit default prediction system 
 Many credit risk models rely on post approval information or random data splits, leading to data leakage and overly optimistic results. This project enforces strict chronological splits and removes all post loan variables to better reflect real world lending conditions.
 
 ## Dataset and Splits
-The dataset consists of accepted LendingClub loans from 2015 to 2019. The prediction target is binary, distinguishing default like outcomes from fully paid loans.
+The dataset consists of accepted LendingClub loans from 2015 to 2018. The prediction target is binary, distinguishing default like outcomes from fully paid loans.
 
 Data is split chronologically:
 Training: 2015 to 2016
