@@ -2,7 +2,7 @@
 A Time Aware and Interpretable Baseline
 
 ## Overview
-This project builds a leakage free, time aware credit default prediction system using LendingClub loan data. The goal is to predict default risk at loan approval using only origination time features, emphasizing realistic evaluation and interpretability rather than inflated performance.
+This project builds a leakage-free, time aware credit default prediction system using LendingClub loan data. The goal is to predict default risk at loan approval using only origination time features, emphasizing realistic evaluation and interpretability rather than inflated performance.
 
 ## Motivation
 Many credit risk models rely on post approval information or random data splits, leading to data leakage and overly optimistic results. This project enforces strict chronological splits and removes all post loan variables to better reflect real world lending conditions.
@@ -41,4 +41,4 @@ train_results contains prediction outputs and evaluation plots
 LendingClub_ds contains compressed validation and test datasets
 
 ## Future Work
-Future directions include SHAP based interpretability, benchmarking against additional tree based models, and fairness analysis.
+Future directions include SHAP-based interpretability, benchmarking against additional tree based models, and fairness analysis.
